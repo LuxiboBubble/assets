@@ -1,0 +1,25 @@
+{
+  "name": "Luxibo Bubble",
+  "website": "https://luxibobubble.com/",
+  "description": "Luxibo Bubble (LXB) is a BEP20 token on BNB Smart Chain.",
+  "explorer": "https://bscscan.com/token/0x93B8f32F7E364449C0C691F32DE9Db343d8Ef82c",
+  "type": "BEP20",
+  "symbol": "LXB",
+  "decimals": 18,
+  "status": "active",
+  "id": "0x93B8f32F7E364449C0C691F32DE9Db343d8Ef82c",
+  "links": [
+    {
+      "name": "website",
+      "url": "https://luxibobubble.com/"
+    },
+    {
+      "name": "twitter",
+      "url": "https://x.com/LuxiboBubble"
+    },
+    {
+      "name": "telegram",
+      "url": "https://t.me/LuxiboBubble"
+    }
+  ]
+}
